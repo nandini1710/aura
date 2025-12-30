@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA — UNAPOLOGETIC STREETWEAR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="promo-bar">USE CODE "AURA10" FOR 10% OFF YOUR FIRST DROP</div>
+
+<header class="navbar">
+    <div class="logo" onclick="window.scrollTo(0,0)">AURA</div>
+    <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#collection">Drop</a>
+        <a href="#bag">Bag (<span id="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-container">
+        <p class="hero-date">ESTABLISHED 2025</p>
+        <h1>AURA</h1>
+        <div class="hero-subtitle">UNAPOLOGETIC FASHION</div>
+    </div>
+</section>
+
+<section id="about" class="about-section">
+    <div class="about-container">
+        <span class="eyebrow">THE MANIFESTO</span>
+        <h2>WE DON'T SELL CLOTHES.<br>WE PROVIDE THE ARMOR.</h2>
+        <div class="about-grid">
+            <div class="about-col">
+                <h3>WHO WE ARE</h3>
+                <p>AURA is a high-street collective born in the shadows of the underground. We believe fashion should be a silent statement.</p>
+            </div>
+            <div class="about-col">
+                <h3>OUR CRAFT</h3>
+                <p>Every piece is engineered for the modern rebel, focusing on exaggerated silhouettes and premium fabrics.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="collection" class="collection">
+    <div class="grid">
+        <div class="product" data-name="Biker Leather" data-price="2499">
+            <div class="badge">BESTSELLER</div>
+            <div class="img-box"><img src="images/leather.png"></div>
+            <div class="details"><span>LEATHER JACKET</span><strong>₹2,499</strong></div>
+            <button class="add-to-cart">ADD TO BAG</button>
+        </div>
+        <div class="product" data-name="Graphic Hoodie" data-price="1699">
+            <div class="img-box"><img src="images/hoodie.png"></div>
+            <div class="details"><span>GRAPHIC HOODIE</span><strong>₹1,699</strong></div>
+            <button class="add-to-cart">ADD TO BAG</button>
+        </div>
+        <div class="product" data-name="Boxy Crewneck" data-price="1999">
+            <div class="img-box"><img src="images/crewneck.png"></div>
+            <div class="details"><span>SWEATSHIRT</span><strong>₹1,999</strong></div>
+            <button class="add-to-cart">ADD TO BAG</button>
+        </div>
+        <div class="product" data-name="Utility Shirt" data-price="1699">
+            <div class="img-box"><img src="images/blackshirt.png"></div>
+            <div class="details"><span>BLACK SHIRT</span><strong>₹1,699</strong></div>
+            <button class="add-to-cart">ADD TO BAG</button>
+        </div>
+        <div class="product" data-name="Zip Hoodie" data-price="2099">
+            <div class="img-box"><img src="images/zipitup.png"></div>
+            <div class="details"><span>ZIP UP HOODIE</span><strong>₹2,099</strong></div>
+            <button class="add-to-cart">ADD TO BAG</button>
+        </div>
+        <div class="product" data-name="Raw Denim" data-price="2599">
+            <div class="img-box"><img src="images/denimjacket.png"></div>
+            <div class="details"><span> DENIM JACKET</span><strong>₹2,599</strong></div>
+            <button class="add-to-cart">ADD TO BAG</button>
+        </div>
+    </div>
+</section>
+
+<section id="bag" class="bag">
+    <div class="bag-container">
+        <h2>YOUR SELECTIONS</h2>
+        <div id="cart-items"></div>
+        <div class="cart-total">
+            <span>TOTAL</span>
+            <strong>₹<span id="cart-total-price">0</span></strong>
+        </div>
+        <button class="checkout-btn" onclick="goToSignUp()">PROCEED TO CHECKOUT</button>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+[
+  {
+    "items": [
+      "hoodie.png"
+    ],
+    "total": 55,
+    "id": 1767073081112,
+    "createdAt": "2025-12-30T05:38:01.112Z"
+  },
+  {
+    "items": [
+      "Raw Denim"
+    ],
+    "total": 2599,
+    "customer": "Nandini Raj",
+    "id": 1767099005426,
+    "createdAt": "2025-12-30T12:50:05.426Z"
+  },
+  {
+    "items": [
+      "Graphic Hoodie"
+    ],
+    "total": 1699,
+    "customer": "Nandini Raj",
+    "id": 1767101103952,
+    "createdAt": "2025-12-30T13:25:03.952Z"
+  }
+]

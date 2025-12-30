@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA — CHECKOUT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">AURA</div>
+            <div class="nav-links">
+                <a href="index.html">HOME</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="checkout-container">
+        <section class="shipping-details">
+            <h2>SHIPPING DETAILS</h2>
+            <form id="checkout-form">
+                <input type="text" placeholder="FULL NAME" required>
+                <input type="text" placeholder="SHIPPING ADDRESS" required>
+                <div class="form-row">
+                    <input type="text" placeholder="CITY" required>
+                    <input type="text" placeholder="PINCODE" required>
+                </div>
+                <input type="tel" placeholder="PHONE NUMBER" required>
+            </form>
+
+            <h2>PAYMENT METHOD</h2>
+            <div class="payment-method">
+                <label>
+                    <input type="radio" name="payment" checked> CASH ON DELIVERY
+                </label>
+            </div>
+        </section>
+
+        <section class="order-summary">
+            <h2>ORDER SUMMARY</h2>
+            <div id="cart-items"></div>
+
+            <div class="summary-totals">
+                <div class="total-row">
+                    <span>SUBTOTAL</span>
+                    <span>₹<span id="cart-total-price">0</span></span>
+                </div>
+                <div class="total-row">
+                    <span>SHIPPING</span>
+                    <span>FREE</span>
+                </div>
+                <hr>
+                <div class="total-row final-total">
+                    <strong>TOTAL</strong>
+                    <strong>₹<span id="cart-total-final">0</span></strong>
+                </div>
+            </div>
+
+            <button type="button" onclick="placeOrder()" class="checkout-btn">
+                PLACE ORDER
+            </button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Extra helper to update the final total span if needed
+        function syncTotals() {
+            const total = document.getElementById('cart-total-price').innerText;
+            const finalTotal = document.getElementById('cart-total-final');
+            if (finalTotal) finalTotal.innerText = total;
+        }
+        // Run sync periodically or after UI updates
+        setInterval(syncTotals, 500);
+    </script>
+</body>
+</html>
